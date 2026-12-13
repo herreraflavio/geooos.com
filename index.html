@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080e20">
+    <title>Geooos — stewarding the universe</title>
+    <meta name="description" content="Geooos builds tools for creating and sharing maps. Explore Logit, our interactive map builder for the web.">
+    <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml" sizes="any">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <header class="page-width">
+      <a class="brand" href="#top" aria-label="Geooos home">
+        <img src="assets/favicon.svg?v=2" width="64" height="64" alt="">
+        geooos
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#logit">Logit</a>
+        <a class="contact" href="mailto:contact@flavioherrera.com">
+          Contact
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="tagline">
+        <picture class="hero-photo">
+          <source media="(orientation: portrait)" srcset="assets/earth-mobile.webp" width="1280" height="1420">
+          <img src="assets/earth.webp" width="2560" height="1600" fetchpriority="high"
+            alt="A distant golden Sun and a crescent Moon above the blue curve of Earth, with West Africa and the Atlantic in view.">
+        </picture>
+        <div class="hero-inner panel-content page-width">
+          <h1 id="tagline">stewarding <span>the universe</span></h1>
+          <a class="explore" href="#products">
+            Explore products
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <section id="products" aria-labelledby="products-title">
+        <article class="product" id="logit" aria-labelledby="logit-name">
+          <div class="map-photo">
+            <img class="map-preview" src="assets/logit-campus.webp" width="2569" height="998" loading="lazy"
+              alt="An example route across a 3D campus map in Logit, ending at a pin beside the lake.">
+            <svg class="route" viewBox="0 0 2569 998" aria-hidden="true">
+              <defs>
+                <path id="walk" d="M968 539 1185 391 1206 365 1474 486 1493 469 1531 449Q1559 432 1532 397L1504 363 1422 319 1390 314"/>
+              </defs>
+              <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <use href="#walk" stroke="white" stroke-width="11"/>
+                <use href="#walk" stroke="var(--earth)" stroke-width="7"/>
+              </g>
+              <circle cx="968" cy="539" r="12" fill="var(--earth)" stroke="white" stroke-width="5"/>
+              <path fill="var(--sun)" stroke="white" stroke-width="3" d="M1390 314c-7-10-28-31-28-49a28 28 0 0 1 56 0c0 18-21 39-28 49Z"/>
+              <circle cx="1390" cy="265" r="10" fill="var(--navy)"/>
+            </svg>
+          </div>
+          <div class="panel-content page-width">
+            <div class="intro">
+              <h2 id="products-title">Products &amp; services</h2>
+              <h3 id="logit-name">
+                <img class="logit" src="assets/logit.png" width="394" height="196" alt="Logit">
+                <span>Map Builder</span>
+              </h3>
+              <p class="description">Drop pins, draw routes, and share your interactive map with a link.</p>
+              <div class="actions">
+                <a class="primary" href="https://mapbuilder.ucmercedhub.com/">
+                  Open Logit
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+                </a>
+                <button class="text-action" data-dialog="guide" aria-haspopup="dialog">
+                  How it works
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-info page-width">
+        <section id="about">
+          <h2>About Geooos</h2>
+          <p>We build software for creating and sharing maps.<br>
+            The three o’s in Geooos represent
+            <span class="bodies"><span class="earth">Earth</span>, <span class="moon">the Moon</span>, and <span class="sun">the Sun</span>.</span>
+          </p>
+        </section>
+        <section>
+          <h2>Questions and invoices</h2>
+          <div class="email">
+            <a href="mailto:contact@flavioherrera.com">contact@flavioherrera.com</a>
+            <button id="copy" aria-label="Copy email address" title="Copy email address">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="8" y="8" width="12" height="13" rx="2.5"/>
+                <path d="M15 5V4.8A1.8 1.8 0 0 0 13.2 3H5.5A2.5 2.5 0 0 0 3 5.5v8A2.5 2.5 0 0 0 5.5 16"/>
+              </svg>
+            </button>
+            <span id="copy-status" role="status"></span>
+          </div>
+        </section>
+      </div>
+      <div class="footer-base page-width">
+        <div class="attribution">
+          <small>© <span id="year">2026</span> Geooos</small>
+          <a href="assets/credits.txt" class="credit-link" data-dialog="credits" aria-haspopup="dialog">
+            Photos by NASA
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5"/>
+              <path d="M12 11v5m0-9v.1"/>
+            </svg>
+          </a>
+        </div>
+        <a class="back-top" href="#top">
+          Back to top
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg>
+        </a>
+      </div>
+    </footer>
+
+    <dialog id="guide" aria-labelledby="guide-title">
+      <button class="close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      <h2 id="guide-title">How Logit works</h2>
+      <ol>
+        <li><strong>Pin your places</strong><p>Choose a spot on the map and add a name and a note.</p></li>
+        <li><strong>Draw routes and areas</strong><p>Connect stops with a line or draw a boundary around a site.</p></li>
+        <li><strong>Share your map</strong><p>Send a link so others can explore your map and open your notes.</p></li>
+      </ol>
+      <a class="primary" href="https://mapbuilder.ucmercedhub.com/">
+        Open Logit
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </a>
+    </dialog>
+
+    <dialog id="credits" aria-labelledby="credits-title">
+      <button class="close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      <h2 id="credits-title">Image credits</h2>
+      <p>We combined three NASA images and adjusted the sizes and distances for this view.</p>
+      <p><strong>Earth</strong> · <a href="https://www.nasa.gov/image-article/hello-world/">Hello, World</a><br>
+        NASA, Artemis II · April 2, 2026
+      </p>
+      <p><strong>Moon</strong> · <a href="https://images.nasa.gov/details/iss071e407666">Waning crescent</a><br>
+        NASA, ISS Expedition&nbsp;71 · July 29, 2024
+      </p>
+      <p><strong>Sun</strong> · <a href="https://science.nasa.gov/photojournal/image-of-sun-from-nasas-solar-dynamics-observatory/">Solar Dynamics Observatory</a><br>
+        NASA/GSFC · September 10, 2025
+      </p>
+    </dialog>
+  </body>
+</html>

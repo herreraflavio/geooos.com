@@ -1,0 +1,43 @@
+Geooos image sources
+====================
+
+The three o’s in Geooos represent Earth, the Moon, and the Sun.
+The desktop and mobile hero images combine three NASA observations.
+Their relative sizes, positions, and distances are illustrative.
+The images were cropped, rotated, resized, and color graded. The sky
+uses a crop of the Earth exposure, with noise reduction and a navy
+background. The Sun’s glow comes from softened copies of the solar
+image. No AI-generated imagery was used.
+
+Earth and sky
+-------------
+"Hello, World" (art002e000192)
+NASA, Artemis II, April 2, 2026
+https://www.nasa.gov/image-article/hello-world/
+https://images.nasa.gov/details/art002e000192
+https://images-assets.nasa.gov/image/art002e000192/art002e000192~orig.jpg
+
+Moon
+----
+"A waning crescent moon hangs against the black of space" (iss071e407666)
+NASA, International Space Station, Expedition 71, July 29, 2024
+https://images.nasa.gov/details/iss071e407666
+https://images-assets.nasa.gov/image/iss071e407666/iss071e407666~orig.jpg
+
+Sun
+---
+"Image of Sun From NASA’s Solar Dynamics Observatory" (PIA26681)
+NASA/GSFC/Solar Dynamics Observatory, September 10, 2025
+Colorized extreme ultraviolet image, AIA 171 angstroms
+https://science.nasa.gov/photojournal/image-of-sun-from-nasas-solar-dynamics-observatory/
+https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26681/PIA26681.jpg
+
+Logit
+-----
+The Logit wordmark was cropped from the map builder website, with the
+background removed and a white treatment for contrast on dark screens.
+https://mapbuilder.ucmercedhub.com/branding/logo.png
+
+Campus map preview from the Logit website, converted to WebP.
+https://mapbuilder.ucmercedhub.com/banner/og-image.jpg
+The line and pin show an illustrative route drawn over the campus map.

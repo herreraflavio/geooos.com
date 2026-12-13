@@ -1,0 +1,4 @@
+.DS_Store
+
+# Local reference image. The homepage uses the optimized WebP files.
+/assets/hero.png
